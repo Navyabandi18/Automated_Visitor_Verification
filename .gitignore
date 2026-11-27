@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+visitor_images/
+qr_codes/
+id_cards/
+temp/
+exports/
+.vscode/
+test_voice.py
+test_telugu_voice.py
