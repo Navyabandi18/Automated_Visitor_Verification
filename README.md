@@ -30,6 +30,9 @@ It also provides voice-based interaction in English and Telugu to make visitor r
 | qrcode | QR code generation |
 | SpeechRecognition | Voice input |
 | pyttsx3 | Text-to-speech conversion |
+| gTTS | Google Text-to-Speech |
+| ReportLab | PDF report generation |
+| OpenPyXL | Excel report generation |
 
 ## Features
 
@@ -65,6 +68,7 @@ It also provides voice-based interaction in English and Telugu to make visitor r
 - Maintain visitor records.
 - View stored visitor photographs.
 - Access visitor reports.
+- Generate PDF and Excel reports.
 
 ## Project Structure
 
@@ -88,16 +92,28 @@ Automated_Visitor_Verification_v2/
 │   ├── visitor.py
 │   └── visitors_list.py
 │
+├── screenshots/
+│   ├── 01_home.jpeg
+│   ├── 02_login.jpeg
+│   ├── 03_dashboard.jpeg
+│   ├── 04_visitor_registration.jpeg
+│   ├── 05_camera_capture.jpeg
+│   ├── 06_visitor_id_card.jpeg
+│   ├── 07_visitor_records.jpeg
+│   └── 08_reports.jpeg
+│
 ├── config.py
 ├── database.py
 ├── main.py
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
 ## Installation and Setup
 
 ### Prerequisites
+
 - Python 3 installed.
 - Visual Studio Code (recommended).
 - Webcam for visitor photo capture.
@@ -153,6 +169,40 @@ python main.py
 8. Capture the visitor's photograph.
 9. Generate the digital visitor ID pass with a QR code.
 10. View and manage visitor records through the dashboard.
+
+## Screenshots
+
+### 1. Home Screen
+
+![Home Screen](screenshots/01_home.jpeg)
+
+### 2. Admin Login
+
+![Admin Login](screenshots/02_login.jpeg)
+
+### 3. Admin Dashboard
+
+![Admin Dashboard](screenshots/03_dashboard.jpeg)
+
+### 4. Visitor Registration
+
+![Visitor Registration](screenshots/04_visitor_registration.jpeg)
+
+### 5. Camera Capture
+
+![Camera Capture](screenshots/05_camera_capture.jpeg)
+
+### 6. Generated Visitor ID Card
+
+![Visitor ID Card](screenshots/06_visitor_id_card.jpeg)
+
+### 7. Visitor Records
+
+![Visitor Records](screenshots/07_visitor_records.jpeg)
+
+### 8. Reports
+
+![Reports](screenshots/08_reports.jpeg)
 
 ## Database
 
